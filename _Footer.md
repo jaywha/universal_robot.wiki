@@ -1,2 +1,2 @@
-© Copyright 2018 Johnson Outdoors Marine Electronics, Inc. ==> For individual files and additions!
+© Copyright 2018 Johnson Outdoors Marine Electronics, Inc. ==> For individual files and additions!  
 All rights reserved to ROS-Industrial's project and their stuff...
